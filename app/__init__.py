@@ -1,0 +1,1 @@
+# ShopForge ASGI app entry
